@@ -27,7 +27,7 @@ my-homepage/
 | Json2TG | [json2tg.soundspace.club](https://json2tg.soundspace.club/)，需访问凭据 |
 | ToPics 韵律画图 | [topics.soundspace.club](https://topics.soundspace.club/)，需访问凭据 |
 | 音视频转换与剪辑 | [公开源码](https://github.com/myddgithub/media-workbench-web)，支持本地部署；NAS 服务通过获授权的 Tailscale 通道访问，连接方式请联系咨询 |
-| CHIFI Player | [公开源码与安装包](https://github.com/myddgithub/CHIFI-Player/releases)，Windows / macOS 本地高保真播放器；ASIO 1-bit / DoP / PCM 回退、多声道下混、SACD 双区导入、1-bit 波形与电平（最新 0.2.57） |
+| CHIFI Player | [公开源码与安装包](https://github.com/myddgithub/CHIFI-Player/releases)，Windows / macOS 本地高保真播放器；DSD 的 ASIO 1-bit / DoP / PCM 回退，拾韵页本地人声分离与音高、频谱分析（最新 0.3.1） |
 | Speech Lab | [GitHub 私有仓库](https://github.com/myddgithub/speech-lab)，尚未公开，仅获授权用户可访问 |
 | WhisperX-Me | 使用主页提供的 Tailscale HTTPS 入口，需连接获授权的 Tailscale 通道，服务主机保持开机且 WhisperX-Me 服务已启动；网页录音需允许浏览器使用麦克风，访问权限请联系咨询 |
 | SoundSpace 语料平台 | [恢复原有平台入口](http://192.168.1.2:8000/)，需在同一局域网或使用可访问 NAS 局域网的 Tailscale 通道，并以管理员分发的账号登录 |
